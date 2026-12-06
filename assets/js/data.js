@@ -2,10 +2,22 @@
    SALIM PORTFOLIO — CONTENT DATA
    Edit this file to update projects, teaching, research, writing,
    and photography without changing the page layouts.
+
+   - Image paths are relative to the site root (no leading slash).
+   - Project count, years of experience and teaching hours are all
+     computed from this file.
+   - Project categories drive the filters:
+       product · platform · ai · frontend · mobile
+     (any other category, e.g. "e-commerce", shows under "All").
+   - Writing and photography entries marked placeholder:true are
+     hidden from visitors until you replace them (or set
+     showPlaceholders: true to preview the slots).
    ============================================================ */
 
 window.PORTFOLIO_DATA = {
   developerStartYear: 2020,
+
+  showPlaceholders: false,
 
   contact: {
     location: "⚲ Perak, Malaysia",
@@ -32,7 +44,7 @@ window.PORTFOLIO_DATA = {
       ],
       url: "https://fifi-and-lili.netlify.app/",
       linkLabel: "View live project",
-      image: "assets/img/fifi-lili.png"
+      image: "assets/img/projects/fifi-lili.webp"
     },
 
     {
@@ -43,7 +55,7 @@ window.PORTFOLIO_DATA = {
       tags: ["Responsive", "Corporate UI", "Multi-page"],
       url: "https://opencloudtechnologiesltd.ng/",
       linkLabel: "View live project",
-      image: "assets/img/opencloud.png"
+      image: "assets/img/projects/opencloud.webp"
     },
 
     {
@@ -61,7 +73,7 @@ window.PORTFOLIO_DATA = {
   ],
   url: "https://metro-and-homes.netlify.app/",
   linkLabel: "View live project",
-  image: "assets/img/metro-homes.png"
+  image: "assets/img/projects/metro-homes.webp"
 },
 
     {
@@ -72,7 +84,7 @@ window.PORTFOLIO_DATA = {
       tags: ["Payments", "Escrow", "Web App"],
       url: "https://kariyapay.com",
       linkLabel: "View live project",
-      image: "assets/img/kariyapay.png"
+      image: "assets/img/projects/kariyapay.webp"
     },
     {
       title: "School Management System",
@@ -82,7 +94,7 @@ window.PORTFOLIO_DATA = {
       tags: ["AI", "Role-based", "SaaS"],
       url: "https://edumacro.com",
       linkLabel: "View live project",
-      image: "assets/img/edumacro.png"
+      image: "assets/img/projects/edumacro.webp"
     },
     {
       title: "MetroLabX",
@@ -92,7 +104,7 @@ window.PORTFOLIO_DATA = {
       tags: ["Responsive", "Corporate UI", "Multi-page"],
       url: "https://metrolabx.com",
       linkLabel: "View live project",
-      image: "assets/img/metrolabx.png"
+      image: "assets/img/projects/metrolabx.webp"
     },
     {
       title: "Kuantarium Technologies",
@@ -102,7 +114,7 @@ window.PORTFOLIO_DATA = {
       tags: ["Responsive", "Corporate UI", "Multi-page"],
       url: "https://kuantarium.com",
       linkLabel: "View live project",
-      image: "assets/img/ktl.png"
+      image: "assets/img/projects/ktl.webp"
     },
     {
       title: "Visitor Management System",
@@ -112,7 +124,7 @@ window.PORTFOLIO_DATA = {
       tags: ["UI/UX", "Conversion", "Responsive"],
       url: "https://visitavia.com",
       linkLabel: "View live project",
-      image: "assets/img/visitavia.png"
+      image: "assets/img/projects/visitavia.webp"
     },
     {
       title: "Rabbit Farm Management System",
@@ -122,7 +134,7 @@ window.PORTFOLIO_DATA = {
       tags: ["Ionic", "Angular", "Capacitor", "Express", "MongoDB"],
       url: "mailto:info@metrolabx.com",
       linkLabel: "Request Demo",
-      image: "assets/img/rabbit-app.jpg"
+      image: "assets/img/projects/rabbit-app.webp"
     },
     {
       title: "Macathie — Buyers",
@@ -132,7 +144,7 @@ window.PORTFOLIO_DATA = {
       tags: ["Angular", "APIs", "Commerce"],
       url: "https://macathie.com",
       linkLabel: "View live project",
-      image: "assets/img/macathie.png"
+      image: "assets/img/projects/macathie.webp"
     },
     {
       title: "Community-led Monitoring Platform",
@@ -142,7 +154,7 @@ window.PORTFOLIO_DATA = {
       tags: ["Analytics", "API", "Dashboard"],
       url: "https://clm.mohsdwb.com",
       linkLabel: "View live project",
-      image: "assets/img/clm.jpeg"
+      image: "assets/img/projects/clm.webp"
     },
     {
       title: "Multilingual Web App",
@@ -152,7 +164,7 @@ window.PORTFOLIO_DATA = {
       tags: ["i18n", "Arabic", "French"],
       url: "https://github.com/devsalimsulaiman/i18n",
       linkLabel: "View repository",
-      image: "assets/img/portfolio-i18n.jpeg"
+      image: "assets/img/projects/portfolio-i18n.webp"
     },
     {
       title: "Macathie — Vendors",
@@ -162,7 +174,7 @@ window.PORTFOLIO_DATA = {
       tags: ["Inventory", "Dashboards", "API"],
       url: "https://vendor.macathie.com",
       linkLabel: "View live project",
-      image: "assets/img/vendors.jpeg"
+      image: "assets/img/projects/vendors.webp"
     },
     {
       title: "Handwriting Recognition",
@@ -172,7 +184,7 @@ window.PORTFOLIO_DATA = {
       tags: ["Python", "TensorFlow", "MNIST"],
       url: "https://github.com/devsalimsulaiman/Handwritten-Digit-Recognition-with-TensorFlow",
       linkLabel: "View repository",
-      image: "assets/img/handwriting.jpeg"
+      image: "assets/img/projects/handwriting.webp"
     }
   ],
 
@@ -238,21 +250,95 @@ window.PORTFOLIO_DATA = {
   },
 
   writing: [
-    { title: "Poem 01", kind: "Poetry", excerpt: "Add a short excerpt from your poem here in assets/js/data.js." },
-    { title: "Poem 02", kind: "Poetry", excerpt: "A compact writing card ready for your title, line or short literary note." },
-    { title: "Poem 03", kind: "Poetry", excerpt: "Keep excerpts brief here and direct readers to Instagram for the complete archive." },
-    { title: "Poem 04", kind: "Poetry", excerpt: "This entry is intentionally easy to replace without touching the page markup." },
-    { title: "Poem 05", kind: "Poetry", excerpt: "Use this space for one or two memorable lines from the piece." },
-    { title: "Poem 06", kind: "Poetry", excerpt: "Selected writing can be reordered directly in the data array." },
-    { title: "Poem 07", kind: "Poetry", excerpt: "A seventh slot is included as requested; add or remove entries freely." }
+    { title: "Poem 01", kind: "Poetry", excerpt: "Add a short excerpt from your poem here in assets/js/data.js.", placeholder: true },
+    { title: "Poem 02", kind: "Poetry", excerpt: "A compact writing card ready for your title, line or short literary note.", placeholder: true },
+    { title: "Poem 03", kind: "Poetry", excerpt: "Keep excerpts brief here and direct readers to Instagram for the complete archive.", placeholder: true },
+    { title: "Poem 04", kind: "Poetry", excerpt: "This entry is intentionally easy to replace without touching the page markup.", placeholder: true },
+    { title: "Poem 05", kind: "Poetry", excerpt: "Use this space for one or two memorable lines from the piece.", placeholder: true },
+    { title: "Poem 06", kind: "Poetry", excerpt: "Selected writing can be reordered directly in the data array.", placeholder: true },
+    { title: "Poem 07", kind: "Poetry", excerpt: "A seventh slot is included as requested; add or remove entries freely.", placeholder: true }
   ],
 
+  /* Photography: 7 portrait frames. Swap src/alt/title/caption for each real photo.
+     Use portrait images (4:5 works best). alt describes what's in the frame for screen readers;
+     caption is the short description shown under the image (on hover on desktop). */
   photography: [
-    { src: "assets/img/gallery/photo-01.svg", alt: "Photography placeholder 01", caption: "Frame 01 — replace with your photograph" },
-    { src: "assets/img/gallery/photo-02.svg", alt: "Photography placeholder 02", caption: "Frame 02 — replace with your photograph" },
-    { src: "assets/img/gallery/photo-03.svg", alt: "Photography placeholder 03", caption: "Frame 03 — replace with your photograph" },
-    { src: "assets/img/gallery/photo-04.svg", alt: "Photography placeholder 04", caption: "Frame 04 — replace with your photograph" },
-    { src: "assets/img/gallery/photo-05.svg", alt: "Photography placeholder 05", caption: "Frame 05 — replace with your photograph" },
-    { src: "assets/img/gallery/photo-06.svg", alt: "Photography placeholder 06", caption: "Frame 06 — replace with your photograph" }
-  ]
+    {
+      src: "assets/img/photos/placeholder-portrait.webp",
+      alt: "Placeholder still: a man in a dark suit and tie, lit in warm amber light, mid-conversation. Subtitle reads: That before you were domesticated, you were like fire.",
+      title: "Frame 01",
+      caption: "“That before you were domesticated, you were like fire.” Placeholder frame; the real photograph lands here soon."
+    },
+    {
+      src: "assets/img/photos/placeholder-portrait.webp",
+      alt: "Placeholder still: a man in a dark suit and tie, lit in warm amber light, mid-conversation. Subtitle reads: That before you were domesticated, you were like fire.",
+      title: "Frame 02",
+      caption: "“That before you were domesticated, you were like fire.” Placeholder frame; the real photograph lands here soon."
+    },
+    {
+      src: "assets/img/photos/placeholder-portrait.webp",
+      alt: "Placeholder still: a man in a dark suit and tie, lit in warm amber light, mid-conversation. Subtitle reads: That before you were domesticated, you were like fire.",
+      title: "Frame 03",
+      caption: "“That before you were domesticated, you were like fire.” Placeholder frame; the real photograph lands here soon."
+    },
+    {
+      src: "assets/img/photos/placeholder-portrait.webp",
+      alt: "Placeholder still: a man in a dark suit and tie, lit in warm amber light, mid-conversation. Subtitle reads: That before you were domesticated, you were like fire.",
+      title: "Frame 04",
+      caption: "“That before you were domesticated, you were like fire.” Placeholder frame; the real photograph lands here soon."
+    },
+    {
+      src: "assets/img/photos/placeholder-portrait.webp",
+      alt: "Placeholder still: a man in a dark suit and tie, lit in warm amber light, mid-conversation. Subtitle reads: That before you were domesticated, you were like fire.",
+      title: "Frame 05",
+      caption: "“That before you were domesticated, you were like fire.” Placeholder frame; the real photograph lands here soon."
+    },
+    {
+      src: "assets/img/photos/placeholder-portrait.webp",
+      alt: "Placeholder still: a man in a dark suit and tie, lit in warm amber light, mid-conversation. Subtitle reads: That before you were domesticated, you were like fire.",
+      title: "Frame 06",
+      caption: "“That before you were domesticated, you were like fire.” Placeholder frame; the real photograph lands here soon."
+    },
+    {
+      src: "assets/img/photos/placeholder-portrait.webp",
+      alt: "Placeholder still: a man in a dark suit and tie, lit in warm amber light, mid-conversation. Subtitle reads: That before you were domesticated, you were like fire.",
+      title: "Frame 07",
+      caption: "“That before you were domesticated, you were like fire.” Placeholder frame; the real photograph lands here soon."
+    }
+  ],
+
+  /* "Latest on Instagram": the 4 posts shown on /free-time. They open in the viewer.
+     The "Visit @salimsulaiman.el" button always links to the full profile.
+     Optional: set useLiveFeed: true once the Netlify function is set up (see README)
+     to replace these with your newest posts automatically. */
+  instagram: {
+    profile: "https://www.instagram.com/salimsulaiman.el/",
+    useLiveFeed: false,
+    posts: [
+      {
+        src: "assets/img/instagram/post-01.webp",
+        title: "Deep Down In My Heart",
+        caption: "Poem",
+        alt: "Poem, Deep Down In My Heart: Deep down in my heart, I wish for everyone’s eternal peace. Irrespective of their race and bloodline, irrespective of their faith, irrespective of how they lived, irrespective of anything. Deep down I wish for every heart that is capable of feeling pain to remain painless for all eternity. If I am offered the chance to take all the pains for eternity, I will take them all just so that everyone will be free of them. This is the level to which I have quietly loved, and this is the level to which I will keep loving. Salim Sulaiman el."
+      },
+      {
+        src: "assets/img/instagram/post-02.webp",
+        title: "Metal mentality",
+        caption: "Note",
+        alt: "Note: There are men that learned some things early in life simply because they grew up with a father. While there are men that learned some things early in life simply because they grew up without a father, yes. The point is, pressure makes diamonds. The pressures of life hit us at different points, and when they hit, sometimes, the only way to keep yourself going is to see yourself as a diamond in progress. Never allow life to cripple you mentally. Come what may, you must keep up with the metal mentality. Salimsulaiman.el"
+      },
+      {
+        src: "assets/img/instagram/post-03.webp",
+        title: "Same Hunger",
+        caption: "Poem",
+        alt: "Poem, Same Hunger: She would decline when I tell her to put her hands in fire. Then she would put her hands in the fire after seeing my anger at her declination. Of this I am sure, she wants me above her own instinctual desire for self-preservation, yes. Burn me to ashes for your light. This is a simple definition for her hunger. I could only feign anger towards her, and with equal freedom from the instinctual desire for self-preservation, I, too, carry same hunger towards her. Salim Sulaiman el."
+      },
+      {
+        src: "assets/img/instagram/post-04.webp",
+        title: "Love and courage",
+        caption: "Note",
+        alt: "Note: The most important thing is that we are moving through life with love. And another important thing is that we are moving through life with courage. Salim Sulaiman el."
+      }
+    ]
+  }
 };

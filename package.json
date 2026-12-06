@@ -1,0 +1,14 @@
+{
+  "name": "salim-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Salim Sulaiman Liman: Working Papers portfolio. Static site + one optional Netlify function for the Instagram feed.",
+  "scripts": {
+    "start": "npx --yes serve . -l 3000",
+    "dev": "npx --yes netlify-cli dev"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.0"
+  }
+}
