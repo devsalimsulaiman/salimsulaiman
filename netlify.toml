@@ -2,6 +2,19 @@
   publish = "."
   functions = "netlify/functions"
 
+# The project archive now lives on the Tech Portfolio page
+[[redirects]]
+  from = "/projects"
+  to = "/tech/#projects"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/projects/*"
+  to = "/tech/#projects"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]

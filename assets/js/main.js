@@ -49,7 +49,7 @@
   var scrim = $(".nav-scrim");
   var mq = window.matchMedia("(max-width: 52rem)");
   if (toggle && nav) {
-    var lockedY = 0;
+    var lockedY = 0, unmountTimer = null;
     var isOpen = function () { return toggle.getAttribute("aria-expanded") === "true"; };
     $$("li", nav).forEach(function (li, i) { li.style.setProperty("--i", i); });
     var focusables = function () {
@@ -58,7 +58,15 @@
     var setOpen = function (open, returnFocus) {
       if (open === isOpen()) return;
       toggle.setAttribute("aria-expanded", String(open));
-      nav.classList.toggle("is-open", open);
+      clearTimeout(unmountTimer);
+      if (open) {
+        nav.classList.add("is-mounted");
+        void nav.offsetWidth;            // let the closed state paint first, so the slide-in animates
+        nav.classList.add("is-open");
+      } else {
+        nav.classList.remove("is-open");
+        unmountTimer = setTimeout(function () { nav.classList.remove("is-mounted"); }, reduceMotion ? 0 : 600);
+      }
       doc.classList.toggle("nav-open", open);
       if (open) {
         lockedY = window.scrollY;
@@ -91,6 +99,30 @@
     });
     var onBp = function () { if (!mq.matches && isOpen()) setOpen(false, false); };
     if (mq.addEventListener) mq.addEventListener("change", onBp); else mq.addListener(onBp);
+  }
+
+  /* ---------- Smart header: hide on scroll down, reveal on scroll up ---------- */
+  var masthead = $(".masthead");
+  if (masthead) {
+    var lastY = window.scrollY, headTick = false;
+    var updateHeader = function () {
+      headTick = false;
+      if (doc.classList.contains("nav-open") || document.body.classList.contains("scroll-locked")) return;
+      var y = window.scrollY, h = masthead.offsetHeight;
+      if (y <= h) {
+        masthead.classList.remove("is-away", "is-pinned");
+      } else if (y > lastY + 6) {
+        if (!masthead.contains(document.activeElement)) masthead.classList.add("is-away");
+      } else if (y < lastY - 6) {
+        masthead.classList.remove("is-away");
+        masthead.classList.add("is-pinned");
+      }
+      lastY = y;
+    };
+    window.addEventListener("scroll", function () {
+      if (!headTick) { headTick = true; requestAnimationFrame(updateHeader); }
+    }, { passive: true });
+    masthead.addEventListener("focusin", function () { masthead.classList.remove("is-away"); });
   }
 
   /* ---------- Portrait: hide gracefully if the file is missing ---------- */
@@ -168,7 +200,7 @@
           '<p class="project__meta">' + esc((p.meta || []).join(" · ")) + "</p>" +
           "<p>" + esc(p.description) + "</p>" + tags +
           (p.url ? '<a class="project__link" href="' + esc(p.url) + '"' + (ext ? ' target="_blank" rel="noopener"' : "") + ">" + esc(label) +
-            '<span class="visually-hidden">: ' + esc(p.title) + "</span>" + (ext ? newTab : "") + ' <span class="arrow" aria-hidden="true">↗</span></a>' : "") +
+            '<span class="visually-hidden">: ' + esc(p.title) + "</span>" + (ext ? newTab : "") + ' <span class="arrow" aria-hidden="true">' + icon("ne") + "</span></a>" : "") +
         "</div></li>";
     }).join("");
   }

@@ -66,7 +66,7 @@ Everything lives in `assets/js/data.js` (same structure as the original site's d
 projects, core tech, courses and teaching hours, research and manuscripts, writing,
 photography and contact details. Save the file and refresh; no build step.
 
-- **Projects:** 14 ported from the original. Screenshots are in `assets/img/projects/` (converted to WebP, ~40 KB each instead of ~1 MB).
+- **Projects:** 14 ported from the original. They now live on the Tech Portfolio page (section 3.4, `/tech/#projects`); the old `/projects/` URL redirects there. Screenshots are in `assets/img/projects/` (converted to WebP, ~40 KB each instead of ~1 MB).
   Filters use the `categories` slugs: `product`, `platform`, `ai`, `frontend`, `mobile`.
 - **Teaching hours** are the sum of `hours` across `academic.courses` (currently 191).
   "Ready for your courses" shows while every course has `placeholder: true`, exactly like the
@@ -93,7 +93,8 @@ the page always shows your latest data.
 
 ```
 index.html            Home
-about/ tech/ projects/ academics/ free-time/ contact/   one index.html each (clean URLs)
+about/ tech/ academics/ free-time/ contact/   one index.html each (clean URLs)
+projects/index.html   redirect stub: the archive now lives at /tech/#projects (Netlify also 301s it)
 404.html
 assets/css/main.css   all styles (tokens at the top: colours, type scale)
 assets/js/data.js     ← edit your content here
@@ -123,6 +124,9 @@ sitemap.xml robots.txt site.webmanifest netlify.toml package.json
 - Works without JavaScript: content, navigation and links are all in the HTML
 
 ## Motion
+
+- The header scrolls away as you read down and slides back in as soon as you scroll up (it stays put while you're tabbing through it)
+- Arrows and other symbols are inline SVG icons, never emoji or font glyphs, so they look identical on iOS, Android and desktop
 
 All motion is progressive and runs only when the visitor hasn't asked for reduced motion:
 - Scroll parallax and pointer tilt on each page's § glyph, page number and accent ring
