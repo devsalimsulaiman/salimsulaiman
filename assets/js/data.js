@@ -214,7 +214,7 @@ window.PORTFOLIO_DATA = {
         code: "TEB3233 ",
         title: "Computer Ethics and Cyber Law",
         semester: "May / 2026",
-        hours: 30,
+        hours: 33,
         summary: "Tutorial Classes for 3rd year undergraduate students. This course examines the ethical issues surrounding computer usage and maps out the direct connection between ethics and modern technology.  It reviews definitions of computer ethics, professional responsibilities, and the basic principles of Malaysian law regarding cyber issues. Core topics include computer security, privacy, global information ethics, and intellectual property.",
         placeholder: true
       },
@@ -222,7 +222,7 @@ window.PORTFOLIO_DATA = {
         code: "TFB1023",
         title: "Database Management System",
         semester: "September / 2026",
-        hours: 101,
+        hours: 93,
         summary: "Lab demonstration for 1st year undergraduate students. Part of the Computing Core Discipline, this course covers the structural creation, standard manipulation, and storage architectures of corporate datasets. It introduces students to entity-relationship modeling, database lifecycle design, relational query constraints, and Structured Query Language (SQL) execution. It provides the data storage foundation required before students advance into higher-tier analytics tracks.",
         placeholder: true
       }
