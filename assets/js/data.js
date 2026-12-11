@@ -230,7 +230,7 @@ window.PORTFOLIO_DATA = {
     research: {
       degree: "MSc in Computer Science by Research",
       university: "Universiti Teknologi PETRONAS (UTP), Malaysia",
-      focus: "Resource-aware artificial intelligence for clinically meaningful and operationally feasible decision support, connecting computer science with clinical sciences through explainable knowledge representation, hospital resource awareness and sepsis-focused reasoning.",
+      focus: "Resource-aware artificial intelligence for clinically meaningful and operationally feasible decision support, connecting computer science with clinical computing through explainable knowledge representation, hospital resource awareness and sepsis-focused reasoning.",
       topic: "Resource-aware explainable knowledge-graph methods for operationally feasible sepsis decision support, with emphasis on linking patient/clinical knowledge to changing operational resources and clinician-supervised decision pathways.",
       outputs: [
         {
