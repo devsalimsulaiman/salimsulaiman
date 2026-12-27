@@ -37,7 +37,7 @@ window.PORTFOLIO_DATA = {
       tags: ["Corporate UI", "Multi-page", "Interactive UI"],
       url: "https://tobstechnology.com/",
       linkLabel: "View live project",
-      image: "assets/img/projects/tobstech.webp"
+      image: "assets/img/projects/tobstech.png"
     },
 
     {
