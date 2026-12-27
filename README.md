@@ -66,7 +66,7 @@ Everything lives in `assets/js/data.js` (same structure as the original site's d
 projects, core tech, courses and teaching hours, research and manuscripts, writing,
 photography and contact details. Save the file and refresh; no build step.
 
-- **Projects:** 14 ported from the original. They now live on the Tech Portfolio page (section 3.4, `/tech/#projects`); the old `/projects/` URL redirects there. Screenshots are in `assets/img/projects/` (converted to WebP, ~40 KB each instead of ~1 MB).
+- **Projects:** 15, newest first (14 ported from the original, plus TobsTech). They now live on the Tech Portfolio page (section 3.4, `/tech/#projects`); the old `/projects/` URL redirects there. Screenshots are in `assets/img/projects/` (converted to WebP, ~40 KB each instead of ~1 MB).
   Filters use the `categories` slugs: `product`, `platform`, `ai`, `frontend`, `mobile`.
 - **Teaching hours** are the sum of `hours` across `academic.courses` (currently 191).
   "Ready for your courses" shows while every course has `placeholder: true`, exactly like the

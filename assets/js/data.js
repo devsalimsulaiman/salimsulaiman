@@ -30,6 +30,17 @@ window.PORTFOLIO_DATA = {
   projects: [
 
     {
+      title: "TobsTech Software Solutions",
+      categories: ["frontend", "product"],
+      meta: ["Website", "Company", "Corporate", "Frontend"],
+      description: "A client corporate website for an Abuja-based software company, presenting its three products (TobMediq electronic medical records, RAGA digital payments and SmartClass school management) alongside its services and the industries it serves. Features an interactive services showcase that rotates automatically and can be paused, with clear routes to product demos and the team.",
+      tags: ["Corporate UI", "Multi-page", "Interactive UI"],
+      url: "https://tobstechnology.com/",
+      linkLabel: "View live project",
+      image: "assets/img/projects/tobstech.webp"
+    },
+
+    {
       title: "Fifi & Lili — Restaurant Platform",
       categories: ["frontend", "product", "platform"],
       meta: ["Restaurant", "Online Ordering", "Reservations", "UI/UX"],
