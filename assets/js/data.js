@@ -30,6 +30,21 @@ window.PORTFOLIO_DATA = {
   projects: [
 
     {
+      title: "My Rabbits — Farm Records App",
+      categories: ["mobile", "product"],
+      meta: ["Android App", "AgriTech", "Offline-first", "UI/UX"],
+      description: "An Android app that lets rabbit farmers keep all their farm records on their phone, with no account and no internet needed. Covers rabbits and cages, breeding and births, feeding, treatments, mortality, expenses and tasks with reminders, brought together in a farm dashboard. Records live in an on-device SQLite database, with backup and restore files and a dark mode.",
+      tags: ["Ionic", "Angular", "Capacitor", "SQLite", "Android"],
+      /* When the app is live on Google Play, put its address between the quotes of url:
+         https://play.google.com/store/apps/details?id=com.metrolabx.myrabbits
+         While url is empty, pendingLabel is shown instead of a link. */
+      url: "",
+      linkLabel: "Get it on Google Play",
+      pendingLabel: "Google Play: to be available",
+      image: "assets/img/projects/my-rabbits.webp"
+    },
+
+    {
       title: "TobsTech Software Solutions",
       categories: ["frontend", "product"],
       meta: ["Website", "Company", "Corporate", "Frontend"],
@@ -136,16 +151,6 @@ window.PORTFOLIO_DATA = {
       url: "https://visitavia.com",
       linkLabel: "View live project",
       image: "assets/img/projects/visitavia.webp"
-    },
-    {
-      title: "Rabbit Farm Management System",
-      categories: ["mobile", "product", "platform"],
-      meta: ["AgriTech", "Mobile + Backend"],
-      description: "A cross-platform farm management app for rabbit breeders, built with Ionic Angular and Capacitor for Android, featuring local notifications, on-device preferences and ApexCharts analytics, backed by an Express + MongoDB API with JWT authentication, helmet security and Joi-validated payloads.",
-      tags: ["Ionic", "Angular", "Capacitor", "Express", "MongoDB"],
-      url: "mailto:info@metrolabx.com",
-      linkLabel: "Request Demo",
-      image: "assets/img/projects/rabbit-app.webp"
     },
     {
       title: "Macathie — Buyers",

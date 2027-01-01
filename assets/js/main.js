@@ -200,7 +200,8 @@
           '<p class="project__meta">' + esc((p.meta || []).join(" · ")) + "</p>" +
           "<p>" + esc(p.description) + "</p>" + tags +
           (p.url ? '<a class="project__link" href="' + esc(p.url) + '"' + (ext ? ' target="_blank" rel="noopener"' : "") + ">" + esc(label) +
-            '<span class="visually-hidden">: ' + esc(p.title) + "</span>" + (ext ? newTab : "") + ' <span class="arrow" aria-hidden="true">' + icon("ne") + "</span></a>" : "") +
+            '<span class="visually-hidden">: ' + esc(p.title) + "</span>" + (ext ? newTab : "") + ' <span class="arrow" aria-hidden="true">' + icon("ne") + "</span></a>" :
+            p.pendingLabel ? '<p class="project__pending">' + esc(p.pendingLabel) + "</p>" : "") +
         "</div></li>";
     }).join("");
   }

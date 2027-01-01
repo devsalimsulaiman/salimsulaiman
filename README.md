@@ -66,8 +66,12 @@ Everything lives in `assets/js/data.js` (same structure as the original site's d
 projects, core tech, courses and teaching hours, research and manuscripts, writing,
 photography and contact details. Save the file and refresh; no build step.
 
-- **Projects:** 15, newest first (14 ported from the original, plus TobsTech). They now live on the Tech Portfolio page (section 3.4, `/tech/#projects`); the old `/projects/` URL redirects there. Screenshots are in `assets/img/projects/` (converted to WebP, ~40 KB each instead of ~1 MB).
+- **Projects:** 15, newest first (My Rabbits replaces the earlier Rabbit Farm Management System entry). They now live on the Tech Portfolio page (section 3.4, `/tech/#projects`); the old `/projects/` URL redirects there. Screenshots are in `assets/img/projects/` (converted to WebP, ~40 KB each instead of ~1 MB).
   Filters use the `categories` slugs: `product`, `platform`, `ai`, `frontend`, `mobile`.
+- **My Rabbits on Google Play:** the card shows "Google Play: to be available" because its `url` in
+  `data.js` is empty. Once the app is live, set `url` to
+  `https://play.google.com/store/apps/details?id=com.metrolabx.myrabbits` and the text becomes a
+  "Get it on Google Play" link. `pendingLabel` works the same way for any project without a `url`.
 - **Teaching hours** are the sum of `hours` across `academic.courses` (currently 191).
   "Ready for your courses" shows while every course has `placeholder: true`, exactly like the
   original. Remove that flag from real courses and it switches to "3 courses".
